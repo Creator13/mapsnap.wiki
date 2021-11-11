@@ -9,6 +9,9 @@ The command will look for a project file (mapsnap.json) in the current working d
 ### `--project`, `-p`:
 When provided with this option, mapsnap will search the current working directory for a *subfolder* containing that project. 
 
+# Aliases
+`snap`, `s`
+
 # Examples
 Take the following folder structure:
 ```
