@@ -3,7 +3,7 @@ Downloads and creates a new snapshot of the map area for the current project.
 ```sh
 > mapsnap snap [--project <name>]
 ```
-The command will look for a project file (mapsnap.json) in the current working directory. If the project option is provided, the command will look for a subfolder of the current working directory that contains that project.
+The command will look for a project file (mapsnap.json) in the current working directory. If the `project` option is provided, the command will look for a subfolder of the current working directory that contains that project.
 
 # Options
 ### `--project`, `-p`:
