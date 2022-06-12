@@ -40,6 +40,9 @@ Defines the way in which the output files will be named. The default format is `
 
 -`index` naming: `myProject34.png` (`[project name][index].png`)
 
+### `--pixel-perfect`, `-P`
+TBD
+
 # Edge cases
 During project creation, you may be prompted with a few question. 
 - If the combination of coordinates and zoom level results in an image larger than 100MP, you will be asked if you want to continue. These large images often have a large file size (hundreds of megabytes), very slow download times (especially on slow connections) and high RAM requirements. It is recommended to choose a smaller area if you don't have a beefy computer and fast internet.
