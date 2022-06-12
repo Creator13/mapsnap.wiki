@@ -1,5 +1,9 @@
 Welcome to the mapsnap wiki!
 
+This documentation is updated for version 2.0.0.
+
 # Commands
-- [init](https://github.com/Creator13/mapsnap/wiki/init)
-- [snap](https://github.com/Creator13/mapsnap/wiki/snap)
+- [init](https://github.com/Creator13/mapsnap/wiki/init-command)
+- [snap](https://github.com/Creator13/mapsnap/wiki/snap-command)
+- [gif](https://github.com/Creator13/mapsnap/wiki/gif-command)
+- [report](https://github.com/Creator13/mapsnap/wiki/report-command)
