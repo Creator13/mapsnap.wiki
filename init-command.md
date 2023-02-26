@@ -41,7 +41,7 @@ Defines the way in which the output files will be named. The default format is `
 -`index` naming: `myProject34.png` (`[project name][index].png`)
 
 ### `--pixel-perfect`, `-P`
-TBD
+Crops the image to the exact pixel of where the coordinate is located. When turned off, the entire tile in which the coordinate falls is downloaded. This causes non-pixel-perfect snaps to always have sizes that are multiples of 256. Off by default.
 
 # Edge cases
 During project creation, you may be prompted with a few question. 
