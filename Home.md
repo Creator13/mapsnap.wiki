@@ -10,4 +10,4 @@ Click one of the commands below for the full usage details.
 - [report](https://github.com/Creator13/mapsnap/wiki/report-command)
 
 # Troubleshooting
-- [Why don't I see my changes on a snapshot?](https://github.com/Creator13/mapsnap/wiki/Why-don't-I-see-my-changes-on-a-map-snapshot%3F)
+- [Why am I not seeing my changes on a map snapshot?](https://github.com/Creator13/mapsnap/wiki/Why-am-I-not-seeing-my-changes-on-a-map-snapshot%3F)
