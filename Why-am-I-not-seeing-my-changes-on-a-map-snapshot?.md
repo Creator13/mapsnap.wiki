@@ -1,4 +1,4 @@
-You just edited the map, made a snapshot, but it's exactly the same as the last one! What's doing on?
+You just edited the map, made a snapshot, but it's exactly the same as the last one! What's going on?
 
 - ### **It takes a while for the map to update**
 
