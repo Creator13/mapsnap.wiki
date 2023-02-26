@@ -1,6 +1,6 @@
 Welcome to the mapsnap wiki!
 
-This documentation is updated for version 2.0.0.
+This documentation is updated for version 2.0.1.
 
 # Commands
 Click one of the commands below for the full usage details.
