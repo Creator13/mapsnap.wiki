@@ -13,10 +13,11 @@ These arguments are required.
 The name of the project. The project will be saved in a subfolder with the project's name. The folder will contain the config file `mapsnap.json`, which also stores the name.
 
 ### `coordA`/`coordB`:
-Two coordinate pairs indicating the bounds of the area to snapshot. A and B can be in any order, as long as they are two corner points of the bounding box. The coordinates should be in decimal form, and separated by a space, comma, or semicolon:
+Two coordinate pairs indicating the bounds of the area to snapshot. A and B can be in any order, as long as they are two corner points of the bounding box. The coordinates should be in decimal form, and separated by a space, comma, forward slash or semicolon:
 - `51.507222, -0.1275`
 - `-33.4392;-70.6478`
 - `50 -100`
+- `45.52450/-65.82191` (this can directly be copied from the url on the openstreetmap.org map viewer)
 
 See also: [Where do I find my coordinates and zoom level?](https://github.com/Creator13/mapsnap#where-do-i-find-my-coordinates-and-zoom-level)
 
